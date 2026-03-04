@@ -40,8 +40,7 @@ A full-stack machine learning application that predicts multiple diseases using 
 - User Authentication  
 - Symptoms-based prediction  
 - Multi-disease ML models  
-- Doctor consultation module  
-- Voice-based symptom input  
+- Doctor consultation module   
 
 ---
 
@@ -55,15 +54,14 @@ A full-stack web application that recommends doctors based on user location and 
 ### ✅ Crime Analysis & Visualization Website  
 A data-driven web platform that analyzes and visualizes crime data using interactive maps and dashboards.
 
-**Tech Used:** JavaScript, JSON datasets, Data Visualization, Web UI  
+**Tech Used:** JavaScript, JSON datasets, Data Visualization, Web UI, Flask
 
 ---
 
 ## 🌱 Currently Learning  
 - Advanced Machine Learning  
 - Data Analytics & Visualization  
-- Cybersecurity & Fraud Detection  
-- Full-Stack Web Development  
+- Cybersecurity & Fraud Detection   
 
 ---
 
