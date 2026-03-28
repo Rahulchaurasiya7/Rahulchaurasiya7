@@ -26,7 +26,7 @@ I am a data-driven and technology-driven engineer who loves transforming data in
 ![SQL](https://img.shields.io/badge/SQL-Intermediate-green?style=flat-square&logo=mysql)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Models%20%26%20Prediction-purple?style=flat-square)
 ![Flask](https://img.shields.io/badge/Flask-Web%20ML%20Apps-lightgrey?style=flat-square&logo=flask)
-![Firebase](https://img.shields.io/badge/Firebase-Backend-yellow?style=flat-square&logo=firebase)
+
 
 ---
 
