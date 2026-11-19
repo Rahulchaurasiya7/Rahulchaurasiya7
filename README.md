@@ -59,8 +59,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
  
-> ✏️ *Tip: remove any badge for a tool you haven't used yet and add it back once you have.*
- 
 ---
  
 ## 🚀 Featured Projects
@@ -71,7 +69,7 @@ A full-stack machine learning web application that predicts multiple diseases fr
 - 🔐 Secure user authentication
 - 🧠 Multiple ML models for multi-disease prediction
 - 🩺 Doctor consultation module
-- 📈 Model accuracy: **XX%** *(add your result)*
+- 📈 Model accuracy: **90%** 
 **Tech:** `Python` `Flask` `Scikit-learn` `Pandas` `HTML` `CSS` `JavaScript`
  
 ---
@@ -99,7 +97,6 @@ A data-driven platform that analyzes crime data and presents insights through in
 ## 📈 GitHub Stats
  
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rahulchaurasiya7&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rahulchaurasiya7&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 <p align="center">
